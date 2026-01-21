@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/rounded_corner_view">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:padding="@dimen/item_board_content_padding">
+
+        <ImageView
+            android:id="@+id/iv_item_board_image"
+            android:layout_width="96dp"
+            android:layout_height="154dp"
+            android:layout_marginTop="15dp"
+            android:src="@drawable/ic_gallery"
+            app:civ_border_color="@color/design_default_color_primary"
+            app:civ_border_width="@dimen/item_board_image_circular_border_width" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/item_board_name_layout_marginStart"
+            android:orientation="vertical">
+
+
+            <TextView
+                android:id="@+id/tv_item_board_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/purple_700"
+                android:textStyle="bold"
+                tools:text="@string/board_name"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_item_board_created_by"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                tools:text="@string/your_name"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_item_board_cls_dept"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                tools:text="@string/class_dept"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_item_board_price"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                tools:text="@string/price"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_item_board_phn_no"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                tools:text="@string/phn_no"
+                android:textSize="18sp"/>
+
+            <Button
+                android:id="@+id/tv_item_delete"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="80dp"
+                app:backgroundTint="@null"
+                android:background="@drawable/gradient_rounded_btn"
+                android:layout_marginTop="10dp"
+                android:text="Delete Ad"
+                android:textStyle="bold"
+                android:textColor="@color/white">
+
+            </Button>
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</LinearLayout>

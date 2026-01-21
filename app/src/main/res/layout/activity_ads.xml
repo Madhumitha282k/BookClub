@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".activity.AdsActivity">
+
+
+    <include
+        android:id="@+id/toolbar_custom"
+        layout="@layout/toolbar_custom"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_ads"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/rv_board_item_delete"/>
+
+    <TextView
+        android:id="@+id/tv_no_boards_available"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="@string/no_boards_available"
+        android:textSize="@dimen/no_boards_available_text_size"
+        android:textColor="@color/teal_200"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"/>
+
+</LinearLayout>

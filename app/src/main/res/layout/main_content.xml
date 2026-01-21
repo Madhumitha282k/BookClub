@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+
+    android:padding="16dp"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:context=".activity.RealTimeDataBaseHomeActivity">
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:elevation="@dimen/card_view_elevation"
+        app:cardCornerRadius="@dimen/card_view_corner_radius">
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_boards_list_rv"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"/>
+
+
+        <TextView
+            android:id="@+id/tv_no_boards_available"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="@string/no_boards_available"
+            android:textSize="@dimen/no_boards_available_text_size"
+            android:textColor="@color/teal_200"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"/>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+
+
+    <!-- <ImageView
+         android:id="@+id/iv_profile_image"
+         android:layout_width="200dp"
+         android:layout_height="180dp"
+         android:src="@drawable/ic_profile_default_image"
+         android:layout_marginBottom="20dp"/>
+
+
+     <Button
+         android:id="@+id/btn_rtd_upload_profile_image"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="Upload image"
+         android:layout_marginBottom="20dp"/>
+
+
+     <TextView
+         android:id="@+id/tv_your_email_rtd"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         tools:text="Your email id is"
+         android:textSize="32sp"
+         android:textStyle="bold"
+         android:textColor="#681F75"
+         android:layout_marginBottom="20dp"/>
+
+     <TextView
+         android:id="@+id/tv_your_user_name_rtd"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         tools:text="Your username"
+         android:textSize="32sp"
+         android:textStyle="bold"
+         android:textColor="#681F75"
+         android:layout_marginBottom="20dp"/>
+
+     <TextView
+         android:id="@+id/tv_your_mobile_num_rtd"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         tools:text="Your mobile number is"
+         android:textSize="32sp"
+         android:textStyle="bold"
+         android:textColor="#681F75"
+         android:layout_marginBottom="20dp"/>
+
+
+
+
+     <Button
+         android:id="@+id/btn_rtd_log_out"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="Sign out"/>
+ -->
+
+
+
+</LinearLayout>

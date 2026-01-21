@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">BookClub</string>
+
+    <string name="please_wait">Please wait</string>
+
+    <!--navigationDrawer strings-->
+    <string name="nav_my_profile">My Profile</string>
+    <string name="nav_sign_out">Sign Out</string>
+    <string name="please_click_back_again_to_exit">Please click back again to exit</string>
+
+
+    <string name="mobile">Mobile</string>
+    <string name="update">UPDATE</string>
+    <string name="my_profile_title">My Profile</string>
+
+
+    <string name="sign_up_description_text">Enter your name, email id and password, to register with us.</string>
+    <string name="name">Name</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+
+    <string name="create_board_title">Create Ad</string>
+    <string name="create">POST AD</string>
+    <string name="board_name">Title and Author Name</string>
+    <string name="price">Price</string>
+    <string name="your_name">Your Name</string>
+    <string name="class_dept">Class and Department</string>
+    <string name="phn_no">Your Phone Number</string>
+
+    <string name="no_boards_available">No Ads Available!!!! </string>
+
+</resources>

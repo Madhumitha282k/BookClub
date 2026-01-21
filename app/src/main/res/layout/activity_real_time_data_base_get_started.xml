@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".activity.RealTimeDataBaseGetStartedActivity">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:gravity="center"
+        android:text="Best Place to Resale Your Books"
+        android:textStyle="bold"
+        android:textSize="18dp"
+        android:textColor="@color/teal_200">
+
+    </TextView>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="500dp"
+        android:src="@drawable/mobile_get_started"/>
+
+
+    <Button
+        android:id="@+id/btn_get_started_sign_in"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign In"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/gradient_rounded_btn"
+        app:backgroundTint="@null"
+        android:textSize="18sp"
+        android:layout_marginBottom="10dp"/>
+
+
+
+    <Button
+        android:id="@+id/btn_get_started_sign_up_"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign Up"
+        android:textColor="@color/teal_200"
+        android:textSize="18sp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/white_bg_rounded_btn"
+        app:backgroundTint="@null" />
+
+
+
+
+
+</LinearLayout>
